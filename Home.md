@@ -1,3 +1,4 @@
-Welcome to the simple_monitor wiki!
+# Welcome to the simple_monitor wiki!
 
-Purpose: provide simple service availability monitoring.
+## Purpose
+Provide simple service availability monitoring.
